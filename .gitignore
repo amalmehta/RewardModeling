@@ -9,3 +9,8 @@ paper/*.aux
 paper/*.log
 paper/*.out
 *.egg-info/
+
+# Build notes, kept local
+/CLAUDE.md
+/Shortcuts.md
+/reward_modeling.md

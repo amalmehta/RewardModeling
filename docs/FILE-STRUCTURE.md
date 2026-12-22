@@ -3,7 +3,6 @@
 ```
 reward_modeling/
 ├── README.md                 at-a-glance overview with figures and links
-├── reward_modeling.md        project spec: decisions, definitions, deferred, changelog
 ├── pyproject.toml, uv.lock   pinned Python environment
 ├── rewardshapes/             the research code
 │   ├── env.py                gridworld dynamics + the five reward shapes
